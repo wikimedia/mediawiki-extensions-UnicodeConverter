@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"unicodeconverter": "یونیکوڈ کنورٹر",
+	"unicodeconverter-desc": "خاص صفحہ ماڈیول دی سادہ مثال۔ [[Special:UnicodeConverter|UTF-8 وچ سٹرنگ ݙتی ڳئی]]، ایہ اونکوں ISO 8859-1 ویب صفحے کیتے موزوں HTML اکائیاں وچ بدل ݙیندا ہے",
+	"unicodeconverter-ok": "بدلو",
+	"unicodeconverter-oldtext": "اصل متن:",
+	"unicodeconverter-newtext": "بدلیا ڳیا متن:"
+}
