@@ -1,11 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Suniltheblue"
+			"Suniltheblue",
+			"सरोज कुमार ढकाल"
 		]
 	},
 	"unicodeconverter": "युनिकोड रूपान्तरणकर्ता",
-	"unicodeconverter-ok": "ठीक छ",
+	"unicodeconverter-ok": "रूपान्तरण गर्नुहोस्",
 	"unicodeconverter-oldtext": "मूल पाठ:",
 	"unicodeconverter-newtext": "रूपान्तरित पाठ:"
 }
